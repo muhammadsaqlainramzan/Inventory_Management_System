@@ -1,0 +1,53 @@
+body {
+    font-family: 'Calibri', 'Times New Roman', sans-serif;
+    background-color: #f4f6f9;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    background-color: #b62c0e;
+    border-color: #b62c0e;
+}
+
+.btn-primary:hover {
+    background-color: #8c220b;
+    border-color: #8c220b;
+}
+
+.btn-success {
+    background-color: #28a745;
+}
+
+.table thead th {
+    background-color: #b62c0e;
+    color: white;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #b62c0e;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #8c220b;
+}
+
+/* Form styles */
+.form-control:focus {
+    border-color: #b62c0e;
+    box-shadow: 0 0 0 0.2rem rgba(182, 44, 14, 0.25);
+}
